@@ -1,0 +1,6 @@
+{
+  "name": "DSM",
+  "description": "Traditional and contemporary handloom fashion boutique featuring pure silks, artisanal cottons, outfits, temple jewellery, and handcrafted bags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
